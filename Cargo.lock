@@ -6692,9 +6692,9 @@ checksum = "8ecb6da28b8a351d773b68d5825ac39017e680750f980f3a1a85cd8dd28a47c1"
 
 [[package]]
 name = "upstream-ontologist"
-version = "0.3.26"
+version = "0.3.27"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "1395f6a949c599cc5c794f12d18fcba722b298ac6fde1a54faf0160b2e237010"
+checksum = "dffaffc80c35ebed2bd5a46d526dfe179e9c471d9f371d9b0ee8e5b291120552"
 dependencies = [
  "async-trait",
  "base64 0.23.1",
