@@ -6784,7 +6784,7 @@ checksum = "8ecb6da28b8a351d773b68d5825ac39017e680750f980f3a1a85cd8dd28a47c1"
 [[package]]
 name = "upstream-ontologist"
 version = "0.3.28"
-source = "git+http://[2a01:348:125:8::5]:8085/git/upstream-ontologist.git?branch=freshdebs#e1b35d76c6cbf3721fc91b54d770a70e23e3bb3e"
+source = "git+http://[2a01:348:125:8::5]:8085/git/upstream-ontologist.git?branch=freshdebs#3f9bd67b91ab4db812231b33e60876bd71f2e84c"
 dependencies = [
  "async-trait",
  "base64 0.23.1",
@@ -6794,6 +6794,7 @@ dependencies = [
  "cargo_toml",
  "chrono",
  "configparser",
+ "deb822-fast",
  "debbugs",
  "debcargo",
  "debian-changelog",
