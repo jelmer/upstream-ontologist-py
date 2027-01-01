@@ -6625,7 +6625,7 @@ checksum = "8ecb6da28b8a351d773b68d5825ac39017e680750f980f3a1a85cd8dd28a47c1"
 [[package]]
 name = "upstream-ontologist"
 version = "0.3.28"
-source = "git+http://[2a01:348:125:8::5]:8085/git/upstream-ontologist.git?branch=freshdebs#66d0cb9258a3487bb8d2fa0974b7362e977f2325"
+source = "git+http://[2a01:348:125:8::5]:8085/git/upstream-ontologist.git?branch=_freshdebs#66d0cb9258a3487bb8d2fa0974b7362e977f2325"
 dependencies = [
  "async-trait",
  "base64 0.23.1",
