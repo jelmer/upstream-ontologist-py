@@ -32,4 +32,4 @@ debcargo = ["upstream-ontologist/debcargo"]
 
 # TODO(jelmer): Drop once the fixes are in a release of upstream-ontologist.
 [patch.crates-io]
-upstream-ontologist = { git = "http://[2a01:348:125:8::5]:8085/git/upstream-ontologist.git", branch = "_freshdebs" }
+upstream-ontologist = { git = "https://github.com/jelmer/upstream-ontologist", branch = "_freshdebs" }
