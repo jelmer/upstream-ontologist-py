@@ -6625,7 +6625,7 @@ checksum = "8ecb6da28b8a351d773b68d5825ac39017e680750f980f3a1a85cd8dd28a47c1"
 [[package]]
 name = "upstream-ontologist"
 version = "0.3.28"
-source = "git+https://github.com/jelmer/upstream-ontologist?branch=_freshdebs#66d0cb9258a3487bb8d2fa0974b7362e977f2325"
+source = "git+https://github.com/jelmer/upstream-ontologist?branch=_freshdebs#0028274bcc001491f31b8c5d0f73f7e800f506d0"
 dependencies = [
  "async-trait",
  "base64 0.23.1",
